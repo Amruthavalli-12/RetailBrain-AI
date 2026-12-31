@@ -418,5 +418,5 @@ The insights generated can help Nisha understand store performance, product sale
 
 **Project:** RetailBrain AI  
 **Program:** AI Super 20  
-**Level:** L0 – Data Understanding and Business Insights  
+**Level:** L0 – Dataset Preparation
 **Developer:** Amruthavalli Supriya
