@@ -294,7 +294,12 @@ All four scenario tests passed.
 ## 14. Project Structure
 
 ```text
+
 RetailBrain-AI/
+│
+├── .gitignore
+├── README.MD
+├── requirements.txt
 │
 ├── data/
 │   ├── raw_sales_transactions.csv
@@ -305,35 +310,38 @@ RetailBrain-AI/
 │   └── inventory/
 │       └── current_stock.csv
 │
-├── src/
-│   ├── data_inspection.py
-│   ├── data_validation.py
-│   ├── data_cleaning.py
-│   ├── sales_analysis.py
-│   ├── report_reconciliation.py
-│   ├── event_order_analysis.py
-│   ├── product_trend_analysis.py
-│   ├── independent_sales_verification.py
-│   ├── owner_question_scenario_tests.py
-│   ├── demand_analysis.py
-│   ├── store_demand_analysis.py
-│   ├── normal_demand_analysis.py
-│   ├── inventory_recommendation.py
-│   ├── purchase_order_calculator.py
-│   ├── purchase_order_validation.py
-│   └── purchase_cost_analysis.py
+├── evidence/
+│   ├── 01_data_inspection.png
+│   ├── 02_data_cleaning.png
+│   ├── 03_report_reconciliation.png
+│   ├── 04_sales_verification.png
+│   └── 05_owner_scenario_tests.png
 │
 ├── reports/
 │   ├── L0_business_insights.md
+│   ├── L0_Task7_Evidence_Checklist.md
 │   ├── purchase_order.csv
 │   └── purchase_cost_report.csv
 │
-├── screenshots/
-│
-├── notebooks/
-│
-├── requirements.txt
-└── README.md
+└── src/
+    ├── data_inspection.py
+    ├── data_cleaning.py
+    ├── data_validation.py
+    ├── sales_analysis.py
+    ├── report_reconciliation.py
+    ├── event_order_analysis.py
+    ├── product_trend_analysis.py
+    ├── independent_sales_verification.py
+    ├── owner_question_scenario_tests.py
+    ├── task7_evidence_verification.py
+    ├── demand_analysis.py
+    ├── store_demand_analysis.py
+    ├── normal_demand_analysis.py
+    ├── inventory_recommendation.py
+    ├── purchase_order_calculator.py
+    ├── purchase_order_validation.py
+    └── purchase_cost_analysis.py
+
 ```
 
 ## 15. How to Run the Project
@@ -341,7 +349,7 @@ RetailBrain-AI/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Amruthavalli-12/RetailBrain-AI.git
 ```
 
 ### Step 2: Navigate to the project folder
@@ -350,7 +358,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd RetailBrain-AI
 ```
 
-### Step 3: Install the required library
+### Step 3: Install the required libraries
 
 ```bash
 pip install -r requirements.txt
