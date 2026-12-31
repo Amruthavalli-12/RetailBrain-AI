@@ -1,0 +1,6 @@
+﻿case_id,case_type,date,store_id,transaction_id,evidence,data_condition,investigation_action
+CASE01,Duplicate upload,2026-12-04,STORE01,TX00259,2 source uploads,1 transaction ID repeated,Review source records; count once if confirmed duplicate
+CASE02,Missing daily report,2026-12-10,STORE01,,No report received,Sales amount unknown,Follow up with store; do not convert to zero
+CASE03,Confirmed zero sales,2026-12-07,STORE02,,Report received,Reported sales = 0,Retain as confirmed zero
+CASE04,Legitimate similar purchases,2026-12-10,STORE02,TX01218; TX01219,2 customers; same product and quantity,Different customer IDs and transaction IDs,Keep both transactions
+CASE05,College event bulk order,2026-12-09,STORE01,TX01217,120 Milk Bread packets,Order type = College Event,Analyze separately from routine demand
